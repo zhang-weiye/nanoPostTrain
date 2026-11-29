@@ -223,3 +223,11 @@ __marimo__/
 # Some Big Files
 /model
 /data
+**/model/
+**/models/
+**/data/
+**/datasets/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
